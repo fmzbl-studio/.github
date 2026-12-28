@@ -39,4 +39,4 @@ Orbit works backwards and returns **5**. [Try the inverse example](https://fmzbl
 
 ---
 
-[FMZBL Lab](https://fmzbl.com/) is operated by BUSYCAPY SAS in Uruguay. [Commercial licensing and enquiries](mailto:hello@fmzbl.com)
+[Commercial licensing and enquiries](mailto:hello@fmzbl.com)
